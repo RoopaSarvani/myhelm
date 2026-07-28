@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  pandu:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-07-28T15:37:07.257613527Z"
+    description: A Helm chart for Kubernetes
+    digest: 5991fa2cf333978a5b4b9fce0126f0c65c94c38e31607cd46876076d1d00d263
+    name: pandu
+    type: application
+    urls:
+    - pandu-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-07-28T15:37:07.256784148Z"
